@@ -1,0 +1,60 @@
+{
+  "version": 8,
+  "files": {
+    "main.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "scraper.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "data_storage.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "utils.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "config_manager.py": {
+      "name": "config_manager.py",
+      "module": "utils",
+      "dependencies": [],
+      "status": "completed",
+      "failures": 1
+    },
+    "reporting.py": {
+      "name": "reporting.py",
+      "module": "data",
+      "dependencies": [],
+      "status": "completed",
+      "failures": 1
+    },
+    "html_parser.py": {
+      "name": "html_parser.py",
+      "module": "core",
+      "status": "completed",
+      "dependencies": [
+        "beautifulsoup4"
+      ],
+      "failures": 1
+    },
+    "url_generator.py": {
+      "name": "url_generator.py",
+      "module": "utils",
+      "status": "completed",
+      "dependencies": [],
+      "failures": 1
+    }
+  },
+  "last_updated": "2026-04-14T14:37:37.613800"
+}
